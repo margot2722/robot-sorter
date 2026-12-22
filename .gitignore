@@ -1,0 +1,6 @@
+venv/
+mujoco_menagerie/
+__pycache__/
+.DS_Store
+scene.png
+camera.png
